@@ -3,6 +3,7 @@
 ## Reporting a vulnerability
 
 Please **do not** open a public GitHub issue for security problems.
+Email at `pythonbackport@evanforge.org`
 
 ## Scope
 
